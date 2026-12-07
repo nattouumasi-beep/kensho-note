@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:54:02+09:00",
+  "generated_at": "2026-12-07T13:13:14+09:00",
   "source": "Public PR TIMES, Google News, and giveaway blog RSS; candidates unverified",
   "items": [
     {
@@ -13,6 +13,32 @@
       "method": "form",
       "deadline": null,
       "createdAt": "2026-12-04",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-c9f980383577e89cd8",
+      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分をプレゼント - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iY2drVTdpaXNVT3FwczdlMVFMaEJ3ODdVYzVTbk5ZUE43MGpkelpPOEJ1NDBSQlF6RW9GOW9zeU55cmpYRG5TMVZPMVZRdw?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-07",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-5108b21d21ab5b5df6",
+      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分を - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SWm9rQVZka2EzcGRZWXRWd245eEhrRzVEYWVUQm1aZ2ZiNjBSdUFTN1RmSGtsQW9DY0xUeGtFQjJ1OWpHelZJOVAyUG5RbThXd0lSQVBaTHZXUWkyczBiVmxDSDRTMk9B?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-07",
       "source": "Google ニュース"
     },
     {
@@ -55,9 +81,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-2b57c1ba6a68db9dd7",
-      "title": "抽選でAmazonギフトカード／ Uber Eatsギフトカード 3,000円分が当たる！クリエイターのための情報サイト「CREATIVE VILLAGE」クリスマスプレゼントキャンペーン’26 (2026年12月4日掲載) - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LVTI5TVJpdVRmeG1jb0ljelRsdU9KQ0RyeGZHQUlrMTVNMTVYVS1nMmNNTlRManFmVWlHRVRObFJCazVzZ3dkc2JXTnlQZnBRUkdyMnk2Vk9TaVM3dHNxeUVB?oc=5",
+      "id": "rss-b370f8429cba99f58e",
+      "title": "Amazonギフトカードに東京国際フォーラムの館内共通利用券、抽選でiPadも。「イプロスAI-産業World - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80Tmk4QXdxX280dUp1WEVVZjRwZXZvYlZoZFp0aWtnZkJnZVg0c0pCaVMzTHpIT1ZTX0ZvdFRid0tpbHRNWjFnYnhZbDJBU3N5emF2ZQ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -68,9 +94,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-b370f8429cba99f58e",
-      "title": "Amazonギフトカードに東京国際フォーラムの館内共通利用券、抽選でiPadも。「イプロスAI-産業World - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80Tmk4QXdxX280dUp1WEVVZjRwZXZvYlZoZFp0aWtnZkJnZVg0c0pCaVMzTHpIT1ZTX0ZvdFRid0tpbHRNWjFnYnhZbDJBU3N5emF2ZQ?oc=5",
+      "id": "rss-2b57c1ba6a68db9dd7",
+      "title": "抽選でAmazonギフトカード／ Uber Eatsギフトカード 3,000円分が当たる！クリエイターのための情報サイト「CREATIVE VILLAGE」クリスマスプレゼントキャンペーン’26 (2026年12月4日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LVTI5TVJpdVRmeG1jb0ljelRsdU9KQ0RyeGZHQUlrMTVNMTVYVS1nMmNNTlRManFmVWlHRVRObFJCazVzZ3dkc2JXTnlQZnBRUkdyMnk2Vk9TaVM3dHNxeUVB?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -107,19 +133,6 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-036358ff516cccb7be",
-      "title": "合計2,050名に現金最大1万円やオリジナルグッズが当たる！ 「好きがつながるキャンペーン」実施 - みんなの銀行",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTHBZU1h4NTR3Zlk0cWZJbGo2czlSM1lUYllnXzNETXViT1ZCNEMzMDJXaWs5VDFhTi10djhOeXcyVjU0MkFzbmJudmpMUzNtZTdSSU9jc1pOUDgzODV2RTVuQWhhUm9xbDZkbHpNNXRmWkVEcG5TV3l1cW5Hajg?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-03",
-      "source": "Google ニュース"
-    },
-    {
       "id": "rss-5a314c10b8a0b8ba21",
       "title": "商品券や六花亭の銘菓を抽選でプレゼント 冬のキャンペーン実施中！ - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTWJOTUtLamdDaWJyaUF3d3VuY1ZvdmdWWXFMNUFQZm5CRHhTZmtocmM1aGtyYk9xeWFGN3dKbF9CSlBuUHhuQjVEd2FFYnlGRGhYWg?oc=5",
@@ -146,6 +159,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-1c9a2b51c6f043aaf5",
+      "title": "「メール誤送信対策」に関するアンケート：抽選でAmazonギフトカードが当たる - TechTargetジャパン",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcGVVLWgtWDNuaTZhaTliZ1lxR3hGYVB2NzFsVmE4Mk4zMEtlTE9XeVQ4cUpsMXg2VVR6Z1lHeXdhRjU1anNYTDJHT2ZoQmNxdHpPME1YQ0ZlVm4yZThiWWo5RnJTaFRHRWdITzBXSmY?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-03",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-70dcde81119fa3a291",
       "title": "自転車イベントに関するアンケート、12/21まで実施中！ 抽選でAmazonギフト券5000円分が当たる - サイクルスポーツ.jp",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZUFQyNEpteUtuN2JxdnZKZ0s2UGJ2Q1RTNUVETDBqdGhlckNwVVZzdFhlYnVnYnlpZW9uRUV3aDZPdENyencwNy1sRDI5R3FEZ0p5bjNnS1FxTDZZaEswd0ZsQ3hKTm9KM0xPQVBSbzB1UQ?oc=5",
@@ -159,9 +185,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-66cfca48430f33a957",
-      "title": "Amazonギフトカードに東京国際フォーラムの館内共通利用券、抽選でiPadも。「イプロスAI-産業World 2026」来場特典・キャンペーン7種まとめ＜12/9・10＞ - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdmFhRjFQUmZJYnByRkVyOVVUOUJycmdOTjZCNXoxd01IcnN2WXdCTVA1dG5PSThhSG9lMjlYTWtkRVRkOTA3aVRWRjZMZjhKUmhZQmZaOW9nbWRxWWR6d3VUYnhxM2dLc3c?oc=5",
+      "id": "rss-8a7544c72359804265",
+      "title": "【ココモーラ】口コミ投稿で抽選60名様に最大10,000円分の選べるデジタルギフトカードが当たる！第3弾 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qcW14LWxoYXNCdHdpVHc5cGpRR2QyZGNoQTFtS0tRSjM1UURQRGcycXBjY3V6bDY0aW9pT0JDODl6R1BJRXhqWHJMQXN6RW0yXzVpaC1DMEpLaXM5b3VyQ2FRTS1PSVJJ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -172,9 +198,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-4ad8ea5286ec448a83",
-      "title": "【ココモーラ】口コミ投稿で抽選60名様に最大10,000円分の選べるデジタルギフトカードが当たる！第3弾 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zSGNfelNLcVkxdmZpYldCeGw5bHp3RG5IV3E4bGdyUjBCX0FFREVUNEVncmk5NW8tZzcwV2NpY3JKNllmOVBqeVJmdFAxRlJMYVVZLQ?oc=5",
+      "id": "rss-41b9a125ddb27136e2",
+      "title": "大阪・梅田の地下街「ホワイティうめだ」で豪華ペア旅行・家電ギフトカードなどが当たる『クリスマス抽選会』を12月11日〜25日に開催！（WomanApps） - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnNKN19xeHdTTHJockRrV1BJVTBPTFU5dGRCQlRWTDR4dkVrSnZ0OGYzcHg3TVpTOFpMV21mY29wbkFaWGZJRXZ5R3FsT3RxZHgtNHJyaTlxcTJtWDhfdDh4bUxHSXpfb0Q5VUhhNTNwRlVXc1RnTkZvSHFxNktSME9zRlVnS00?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -211,9 +237,35 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-1c9a2b51c6f043aaf5",
-      "title": "「メール誤送信対策」に関するアンケート：抽選でAmazonギフトカードが当たる - TechTargetジャパン",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcGVVLWgtWDNuaTZhaTliZ1lxR3hGYVB2NzFsVmE4Mk4zMEtlTE9XeVQ4cUpsMXg2VVR6Z1lHeXdhRjU1anNYTDJHT2ZoQmNxdHpPME1YQ0ZlVm4yZThiWWo5RnJTaFRHRWdITzBXSmY?oc=5",
+      "id": "rss-036358ff516cccb7be",
+      "title": "合計2,050名に現金最大1万円やオリジナルグッズが当たる！ 「好きがつながるキャンペーン」実施 - みんなの銀行",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTHBZU1h4NTR3Zlk0cWZJbGo2czlSM1lUYllnXzNETXViT1ZCNEMzMDJXaWs5VDFhTi10djhOeXcyVjU0MkFzbmJudmpMUzNtZTdSSU9jc1pOUDgzODV2RTVuQWhhUm9xbDZkbHpNNXRmWkVEcG5TV3l1cW5Hajg?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-03",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-66cfca48430f33a957",
+      "title": "Amazonギフトカードに東京国際フォーラムの館内共通利用券、抽選でiPadも。「イプロスAI-産業World 2026」来場特典・キャンペーン7種まとめ＜12/9・10＞ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdmFhRjFQUmZJYnByRkVyOVVUOUJycmdOTjZCNXoxd01IcnN2WXdCTVA1dG5PSThhSG9lMjlYTWtkRVRkOTA3aVRWRjZMZjhKUmhZQmZaOW9nbWRxWWR6d3VUYnhxM2dLc3c?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-03",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-4ad8ea5286ec448a83",
+      "title": "【ココモーラ】口コミ投稿で抽選60名様に最大10,000円分の選べるデジタルギフトカードが当たる！第3弾 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zSGNfelNLcVkxdmZpYldCeGw5bHp3RG5IV3E4bGdyUjBCX0FFREVUNEVncmk5NW8tZzcwV2NpY3JKNllmOVBqeVJmdFAxRlJMYVVZLQ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -289,19 +341,6 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-d56103dc3fdc369cb3",
-      "title": "「WEBから選べるギフトカード50,000円分プレゼントキャンペーン」を実施 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FZkFZbzVxa0Vib3lSekdHSVVzRGJ1U2pnVTNYRDdSNUJqQ2dOUUsySHJrODNWQ3owb2xnbmNfTG01TW9xaUxRSElEeUdST015YkpiMA?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-02",
-      "source": "Google ニュース"
-    },
-    {
       "id": "rss-4c28c4af0b92f16978",
       "title": "【抽選でAmazonギフトカードが当たる】HRサービス比較・検討応援キャンペーンのご案内 - HRプロ",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BN2lXcVBxUGQwSkg2TGNhc3hCU2w2MTd3NlZBM3MwZWU1ZTJWV2JNSWpybDNPYXJYRjhVRGVzUHJicmhQYjE2NTE3R1FQRkdJQlJZLXJ0QldxVjdvVmsxdVdn?oc=5",
@@ -331,6 +370,19 @@
       "id": "rss-0b2ea71510a94b898f",
       "title": "大阪・梅田の地下街「ホワイティうめだ」で豪華ペア旅行・家電ギフトカードなどが当たる『クリスマス抽選会』を12月11日～25日に開催！ ～国内・海外ペア旅行や神戸牛など総計約34,000本の豪華賞品が登場！ご利用3,000円ごと、または2,000円ごとに抽選1回！～ | チバテレ - 千葉テレビ放送",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00cHNrUXBucEJRMHhmbkkwQ2c2RU1BT1FKLWpuOVFRYXZpbkYzVC1pVThyYmNGNUJtemctejYyMVQ1Q3lnbnhWX2lwRDJNV0Z3YTZ2NkRCV1AteVdzeTBv?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-02",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-d56103dc3fdc369cb3",
+      "title": "「WEBから選べるギフトカード50,000円分プレゼントキャンペーン」を実施 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FZkFZbzVxa0Vib3lSekdHSVVzRGJ1U2pnVTNYRDdSNUJqQ2dOUUsySHJrODNWQ3owb2xnbmNfTG01TW9xaUxRSElEeUdST015YkpiMA?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -458,6 +510,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-0f4ab56749339f02a0",
+      "title": "Fire TVでTVerにログインし、バラエティを3番組見ると、 Amazonギフトカードが当たる！ - 株式会社TVer",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UelhTUGFxNkxwVWFwd3JuZm8wZF9GMXdFQ0xrQXBkTjJDVWRCVnEzeGNNZUdJUVhPUUt1OHNFMjc4ZDJhNkhRdHVhZXhfcXo3SlZnZA?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-01",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-2e9296411c7c76470b",
       "title": "GOファンド株式会社 冬のAmazonギフト券プレゼントキャンペーンを開始しました。 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91dXhrSDJoX3F3YU45WEFFTnZKLXNZNEc4aFFVYnd4aVEwY1J4bDZLLTNjbkJHb2NBU0kwTHpGSDM1NFFDSjRjTEdJUjVpd3ZlMzJyWTlISy1UaW1QUGJtM3BXRThRcnF5d1dFVVJVdEpNZw?oc=5",
@@ -497,6 +562,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-1dae4ecd874067ebd0",
+      "title": "ライブ配信に革新を起こす「コイントスミュージック」 3週連続新曲リリース！ 年末年始キャンペーンとして、抽選と先着賞で 総額10万円分のAmazonギフトカードを39名に進呈 - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3ckl3LUZISm8xUkctZDFBTnhUZFZRYzNvZmRJa3JoR2g0SGRseU9LUGdibXBhZFdfemZNVHAxUk9LQU10QmQ4bWNFWUVDQQ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-01",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-0cd6872c1acb83f768",
       "title": "GOファンド株式会社 冬のAmazonギフト券プレゼントキャンペーンを開始しました。 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PZnAxQkRKbFR0ZnJpTDFvVlFVSl9lYW1FOHZMVENmNldBbV8zT0FwdTJuTEdkUTdUelJiUUxVd2ljRGVUeVIxZ3JXWVVvU1FUeEpYMg?oc=5",
@@ -513,32 +591,6 @@
       "id": "rss-fec941be8d9108deac",
       "title": "大阪・梅田の地下街「ホワイティうめだ」で豪華ペア旅行・家電ギフトカードなどが当たる『クリスマス抽選会』を12月11日～25日に開催！ - Excite エキサイト",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2QnUxNkQ0QmNuZG9Uc09FU2UxeHdoR3AxWWxPeWE1TGx4N0ZvX3Q5TTd0dno0Vm5sNHMydmNlNW12aEJUblVGNEN0Y0JMd1QzaVZLV05QYktLdG05S2RSXzNR?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-0f4ab56749339f02a0",
-      "title": "Fire TVでTVerにログインし、バラエティを3番組見ると、 Amazonギフトカードが当たる！ - 株式会社TVer",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UelhTUGFxNkxwVWFwd3JuZm8wZF9GMXdFQ0xrQXBkTjJDVWRCVnEzeGNNZUdJUVhPUUt1OHNFMjc4ZDJhNkhRdHVhZXhfcXo3SlZnZA?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-1dae4ecd874067ebd0",
-      "title": "ライブ配信に革新を起こす「コイントスミュージック」 3週連続新曲リリース！ 年末年始キャンペーンとして、抽選と先着賞で 総額10万円分のAmazonギフトカードを39名に進呈 - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3ckl3LUZISm8xUkctZDFBTnhUZFZRYzNvZmRJa3JoR2g0SGRseU9LUGdibXBhZFdfemZNVHAxUk9LQU10QmQ4bWNFWUVDQQ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -676,6 +728,19 @@
       "method": "unknown",
       "deadline": null,
       "createdAt": "2026-12-01",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-0e8deda19d4c6f4b52",
+      "title": "【体験談、大募集！】毎月抽選で10名様にAmazonギフト券1000円分をプレゼント！ - キャリコネニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rNlc1dGRGMU1YcXZ4bE1XMTEzMUU2ZFhYWldNTjVlNzdoU0Q3d2ZMLXpvZzBzSWE1ZUhYTmhvM0ZNLXZIRTBoYkhUSkVsTmxXWWZCa25tRElwYXEyY3pfNnpCQnJndw?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-11-30",
       "source": "Google ニュース"
     },
     {
@@ -1550,61 +1615,48 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-ad7ca1c7c203dab83f",
-      "title": "「業務用PCの導入検討」に関するアンケート：抽選でAmazonギフトカードが当たる - TechTargetジャパン",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5la3FxSHlKR1EtRzd5TjRxbEhDQWZxQm5mOTRVbExHNVN5ZUd4b3lCeWsxNmZuTGJmYjh0WHZkR3pJNGR5LUJKSjlIbEcxU01NbUR5blUyRUpvaWlwSng2bl9kRVM3RWdxMmw0a19uVFc?oc=5",
+      "id": "rss-663df0d08eac6afd1d",
+      "title": "【2027年度LEE読者モニターを10名募集！】読者代表として、誌面作りに参加しませんか？採用された方には最新家電のプレゼントも！ - lee.hpplus.jp",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1c1p5RzlWcGR3djVuSXZMdVp0d0dKS2J6UXVYRnVLNWJPNWVqZjY1ZUFaSlNVNmV3TWt4dmZ3RTdKN254NmhSeE1SNlkxUQ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
+      "category": "家電・デジタル",
+      "priority": 100,
       "registration": "未確認（応募先で確認）",
       "method": "unknown",
       "deadline": null,
-      "createdAt": "2026-11-06",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-698967792688f319c4",
-      "title": "「パズルde懸賞」シリーズ、PayPayポイント総額300万円分が当たる「パズルde懸賞 大抽選会」を11月開催！毎日当たるチャンス＆当選数は過去平均の約55倍 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mNzMxckVZMktWNGF6LS1iQkprWkN1VTYyWUJ2THM2VW01SFR2anRDMHFXVnVKMnctMm1wbmxhZE4zTGxNQzFWX3g4enRzSXBBTjB6YUNhYkQyVGhmUTlsNHA5TlFKZWRRZ0E?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-06",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-73442d07c2a91bc4d8",
-      "title": "「パズルde懸賞」シリーズ、PayPayポイント総額300万円分が当たる「パズルde懸賞 大抽選会」を11月開催！毎日当たるチャンス＆当選数は過去平均の約55倍 - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41R3JQZlM3OUZFcDNGcTZaTG1fRzlocFVtMkdta096VGZ6V0hDOHNtTk12QmNsb1ljclpCSW45cU1QUy1yRENlbDQxcERqalVyYzdqY2h6VWhHdmIxZkJXWmJKMTdScjBFMWJpZHEzTXZVQQ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-06",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-7be4eb2228b03f76ae",
-      "title": "「パズルde懸賞」シリーズ、PayPayポイント総額300万円分が当たる「パズルde懸賞 大抽選会」を11月開催！毎日当たるチャンス＆当選数は過去平均の約55倍 (2026年11月6日掲載) - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzZXU0ZDRXdk5FaWJVZUNZamxKaml0a3RWS05GWGY3b29Da0VaVDlVYy10eVpkX0ZJeUtIZmVNYk83ZlNOREZvdVVjUFBQMEZBMzQ4empZTDdmVC1DX2c5ZF9B?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-06",
+      "createdAt": "2026-12-07",
       "source": "Google ニュース"
     },
     {
       "id": "rss-200c8c1a9d3f11aeb0",
       "title": "『あにいもうと』の主題歌、Uru『それなのに』のCDを抽選で３０名様にプレゼント！｜ニュース｜サタデードラマ10『あにいもうと』 - テレビ朝日",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zWjREUzRpbzFUQ25hZ1FYOUhCZkpPRmdzN3lXaU85bGFzRV8zc1NJdlNyblMwNXZYWFp4LXNKSTc3V3JIX2tuZUFheHlVa21vSG8zY25fUWE0SFpt?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "家電・デジタル",
+      "priority": 100,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-06",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-9e4f4db6c7f6229707",
+      "title": "視聴者プレゼント キャンペーン - TVO テレビ大阪",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5adHFIZjkwd1RhMlZIUU8wZFRjRkpieGpmRlVvTnZldnRSMGQwMUR3WFlMTWpXemZ1bjRpUjZJdjhqS2ZtQlFuRncyamg?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "家電・デジタル",
+      "priority": 100,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-06",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-12532e4a2c85fe24b5",
+      "title": "杉山産婦人科世田谷で12月出産の方全員に育児家電プレゼントへ BetterDays - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ib0RPZ1l2dW85eUhFRHI0cXlxLXJ5THA2Y19KT3hFVzNJLVBjME9yekNacmtkMTJGTnFNbjgzWFEya3RRWHNv?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -1696,19 +1748,6 @@
       "id": "rss-bb6921b7f7f356182d",
       "title": "TBSチャンネル 視聴者限定プレゼント 岩橋玄樹 直筆サイン入りグッズを抽選で合計8名様にプレゼント！ - TBSテレビ",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GVkdkaUVuS0c5MjdwQ2s5VVZhcWRSM3dpS29mWURmNEVWN2FfSkU5amZHT0RkTTNXY1ZtbmFLN2pnNHFZdm9jdEdDU2hlWnh3OUlMeUJJQWJ5dmNEa0Z5T29DWGlodmF4aHM4OE93?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-9e4f4db6c7f6229707",
-      "title": "視聴者プレゼント キャンペーン - TVO テレビ大阪",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5adHFIZjkwd1RhMlZIUU8wZFRjRkpieGpmRlVvTnZldnRSMGQwMUR3WFlMTWpXemZ1bjRpUjZJdjhqS2ZtQlFuRncyamg?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -1888,6 +1927,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-8747d415326349bf0d",
+      "title": "【小田急エース】「京王モール50周年 × 小田急エース60周年 ～新宿西口地下街 合同抽選会～」40,000円相当の人気家電やカタログギフトなどが当たる、両施設初の合同抽選会を開催 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MdDNqbUhKSGZVVDMzUWg3bUd4UV90T2p4U29VRWZDbUxhdlhLWHJHVExRa0pFTElqeEFZbWxfaFdKWFU5TjhOaHlHTHdOSXNSREpyZjdCalVTSzJIS0xVc29yTXJFWElqSndNTTQ4LU9lOXZ2MU5fTUstcw?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "家電・デジタル",
+      "priority": 100,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-11-26",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-f77d249585d7a899da",
       "title": "【小田急エース】「京王モール50周年 × 小田急エース60周年 ～新宿西口地下街 合同抽選会～」40,000円相当の人気家電やカタログギフトなどが当たる、両施設初の合同抽選会を開催 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEb0pubkNldDJuc0F5VTI3cXJhVGRfc2g4Ynl1cGRqZDM2REllQXcwV3VPaS1ENHF6X1ZxYUhSOVlHcXZKSldqQlFtMjJDZWRDeHVpU01seUtZaDVoVVFHdzJmbmV1emZfdVE?oc=5",
@@ -1901,9 +1953,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-bf2bb477f9560db8bf",
-      "title": "４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWODJ4OWVjaWJGSnplSkpTaXFkWUxLYXZEN1Y1SGpmYnJwM2hqYldiZ2JFUmF2WXhRV1E3VXBQU2ZJOTFXbUVHakZZUC1yZ1VVYWQ5Zg?oc=5",
+      "id": "rss-7fdeadce21a80ce461",
+      "title": "＜４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し、両施設初の合同抽選会を開催します！ | 株式会社京王ＳＣクリエイションのプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ySEoxVGxrRFEydURkNTc1OXNtUndVajJOQlR0RkdwV1BvNnNLaUFvd2dIeGhJbGhaazdUYUtINEtsSVVYMFlhWXAzclVqSXl2NU9ueEktVW1ZdmZzeFVVd2tfYTZSS21GMFE?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -1914,9 +1966,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-7fdeadce21a80ce461",
-      "title": "＜４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し、両施設初の合同抽選会を開催します！ | 株式会社京王ＳＣクリエイションのプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ySEoxVGxrRFEydURkNTc1OXNtUndVajJOQlR0RkdwV1BvNnNLaUFvd2dIeGhJbGhaazdUYUtINEtsSVVYMFlhWXAzclVqSXl2NU9ueEktVW1ZdmZzeFVVd2tfYTZSS21GMFE?oc=5",
+      "id": "rss-bf2bb477f9560db8bf",
+      "title": "４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWODJ4OWVjaWJGSnplSkpTaXFkWUxLYXZEN1Y1SGpmYnJwM2hqYldiZ2JFUmF2WXhRV1E3VXBQU2ZJOTFXbUVHakZZUC1yZ1VVYWQ5Zg?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2382,29 +2434,16 @@
       "source": "PR TIMES"
     },
     {
-      "id": "rss-66785effc8927bf1c9",
-      "title": "TBSチャンネル 視聴者限定プレゼント 『BTS WORLD TOUR 'ARIRANG' IN JAPAN』フォトTシャツを合計50名様にプレゼント！ - TBSテレビ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVXJxRGVIUkNoUlRYc3JMYUN1Tzk3SHhRYzI2bVlpWFVxMy1aclY5RkFrdXNLOHR3VHVWWl81M0VZQmVUOFZQLUJqMHg3eEFhdzl5aWdXbVhSTzJmYUowUQ?oc=5",
+      "id": "rss-97bc3a8c83563f50ba",
+      "title": "【16,110円相当が6,390円!?】松屋「2027年 懸賞付きグルメ福袋」は14種26食で買わない理由がない！牛めし・カレー3種・もつ鍋を食べ比べ - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12X0F0T2Vtd3NncUtXdDZjWFNsSTZjam9XWDI0SjlDMnhIM3hCdWJ0X3I4MWpUcUdBWEdFVFNSajl5Uzg1d0VkVEQ4d0EzYWRMYkRSbmpjUjF5WUxka2lOSkpvOTVjRnNMSkJ6QzdlRE1kYTlQeGhr0gF8QVVfeXFMTUVaRk0zNzk3SGZ1a3h1bTVOaS1KX0FYZjdqT012ZjFEdWJaS195M3BBRk80RXBZWHF2RTRuZWNCaVFaUzNUa0xnNWZtbzdHcC1JQ3gzUGx4ZGIyT0RxWEpmNU8wZlRXVzloN1NsVGh4NkxoQmFpekVHZzlxMA?oc=5",
       "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
+      "category": "食品・飲料",
+      "priority": 95,
       "registration": "未確認（応募先で確認）",
       "method": "unknown",
       "deadline": null,
-      "createdAt": "2026-11-06",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-b3732cee9b4a1d7bfb",
-      "title": "バッファロー、「おもいでばこ」発売15周年を記念したプレゼントキャンペーンを開催 15周年を記念した特設サイトも公開 - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rRE50SGdpcE92LUJkOEpOOHBwR2hGWERCUnliazJaRnhXZkhDdmdaUG9kNm9Cc0tQMTJDTEVteVJ5cTFnY09EX081bUI5cnRYME1aejhFbEQwTEFMWTRn?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-06",
+      "createdAt": "2026-12-07",
       "source": "Google ニュース"
     },
     {
@@ -2450,6 +2489,19 @@
       "id": "rss-22ab2b36bb461be96c",
       "title": "淡路島のプライベートヴィラ「THE BOXY AWAJI」で和スイーツプレゼントキャンペーン開催 - South65",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNWHI5UTY2Wm5OanNtMjRNTnpIbENPY1NJZGhacU5nal9SbHBZMjNrZG9icjREa2dfTmlkZnpSVURXZ1ZxTXpKajcyaW1JY19vTXpITEdsNjZmRE13WlhuejdFdm82UE92ckhGYkhaZnZxeWtaS2dYQkw5Nllzbm1rZ1F4b1JvNzJPX0VueUwxNVFnRGZxZWp2X0ZpeGF4aDhCSnBCcFhKWlhTVlBJM2xwQVVoMllNdnUySURkVjRxWUZHc1JnUDduN2RPWTJBc3BZb19zUEZFbDN4VVk3dlloQ05FTWVzb2ZJeEluc2pmX3FjNDluRWpPYXl2dUE1VVlFTlluVnlra3hnTUZpTUN5MXEyOUZHenJraFpMVldkT3pneng5UnhvaDRoU2JtODYyeW1ZYm1hVHJNNWQxV3dR0gG_AkFVX3lxTE1YcjlRNjZabk5qc20yNE1OekhsQ09jU0lkaFpxTmdqX1JscFkyM2tkb2JyNERrZ19OaWRmelJVRFdnVnFNekpqNzJpbUljX29NekhMR2w2NmZETXdaWG56N0V2bzZQT3ZySEZiSFpmdnF5a1pLZ1hCTDk2WXNubWtnUXhvUm83Mk9fRW55TDE1UWdEZnFlanZfRml4YXhoOEJKcEJwWEpaWFNWUEkzbHBBVWgyWU12dTJJRGRWNHFZRkdzUmdQN243ZE9ZMkFzcFlvX3NQRkVsM3hVWTd2WWhDTkVNZXNvZkl4SW5zamZfcWM0OW5Fak9heXZ1QTVVWUVOWW5WeWtreGdNRmlNQ3kxcTI5Rkd6cmtoWkxWV2RPemd6eDlSeG9oNGhTYm04NjJ5bVlibWFUck01ZDFXd1E?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "食品・飲料",
+      "priority": 95,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-03",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-841364ae96b85fc650",
+      "title": "【ほっこり和スイーツプレゼント】淡路島のヴィラ「THE BOXY AWAJI」で12月26日より和スイーツプレゼントキャンペーンを開始。年末年始～1月末の宿泊に、あったかい和スイーツを。 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SalZEZFJpSHJnVThObnhlT051VW1TeGhCVU9Da0dzeVNPWl96dXFRSll5UFpWeW9yTk1XUEtpZHZlNW1vNkhxZkRPWUxuX3RnS0pwU243dktESzkxTjg1Ug?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "食品・飲料",
       "priority": 95,
@@ -2548,58 +2600,6 @@
       "method": "unknown",
       "deadline": null,
       "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-e3054b152e5a6938ce",
-      "title": "【SBIいきいき少短】死亡保険・医療保険・介護保険の資料請求で「天然まぐろ」が抽選で当たるキャンペーンを実施～WEB申込で「お米（新潟魚沼産こしひかり）」をプレゼント - 宮崎日日新聞",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wdjBPRjNqbFExenM3akFOZXhSNlUtMDVCTDFGZERXVGd3dWp5Z0w2QkxTUGFUWnJEX3Qwc3JERUZYaEUtYmNrSTg1LXBVX2dnZUNGdmdVNjVaNnB2dWpiTUtNa21CN3ZCckx2NFF3WjZxWVU?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "食品・飲料",
-      "priority": 95,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-30b4673ca016e91734",
-      "title": "【冬の淡路島旅行に和スイーツを】海を望む一棟貸しヴィラ「villa ocean kamaguchi」、12月26日より宿泊者限定の和スイーツプレゼントを開始。【海を眺めながら楽しむ冬の甘味】 - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tTXFEMzNCTlhCZUJuMjNNS1B1Qk1XWGNxVTVJeWdEdnUwaXdGNzRyVVIySnpEVmYyQkItR0xDZ0x3LUhMZHpEMkt4WnV0QWs?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "食品・飲料",
-      "priority": 95,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-0a90df0c3f5e95c4b2",
-      "title": "ヒロセ通商、豪ドル円取引で食品プレゼントキャンペーン - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oWC1QZDNScVkxZThpYko0djBnaGQtd1dITjFsX2xTeTQxX0hYMU4wUGNhMjMwc3Z5b21aVy1LU1JacFJseHk0?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "食品・飲料",
-      "priority": 95,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-3d718d25c80052ba31",
-      "title": "抽選で30名にジャックアイシリーズの詰め合わせBOXが当たる！「HEAT（ヒート）」が釣り人応援プレゼントキャンペーン【第50弾】を2026年12月1日より開始 - LureNews",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWX08wUlhHd2NjdkV3azRScnV5LXpsMXZ3X0VKQjNHR3FCZ1l0ZTBpaTQ2TmFnNWZCaWtuUU1IYUVSMmh6WERWMg?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "食品・飲料",
-      "priority": 95,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-30",
       "source": "Google ニュース"
     }
   ]
