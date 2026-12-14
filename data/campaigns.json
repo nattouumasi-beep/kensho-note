@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:58:45+09:00",
+  "generated_at": "2026-12-14T19:40:24+09:00",
   "source": "Public PR TIMES, Google News, and giveaway blog RSS; candidates unverified",
   "items": [
     {
@@ -13,6 +13,19 @@
       "method": "form",
       "deadline": null,
       "createdAt": "2026-12-04",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-45bfb841099108dfd7",
+      "title": "「AI活用を前提とした業務PCへの移行状況」に関するアンケート：抽選でAmazonギフトカードが当たる - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ObGcwc1pCak01MTZ3SkIzUnpETXVaaUR1ZzN4YldGcHVUYktiVlVrdS1kU2Z6WFp4bU8zVU91S0Rpa0V4eWNGbE9oUFRhSVlVcWVKa2pxcEhlYlNHaGVkY3pXQk15UWlzRWMzVVZKUmdPQQ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-14",
       "source": "Google ニュース"
     },
     {
@@ -120,6 +133,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-8c6c20100dfa1a0807",
+      "title": "DMM GAMES15周年！ 「16タイプ診断」やリリースタイトルを振り返る特設ページ公開ー現金100万円など当たるプレゼントキャンペーンも - インサイド",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLelBUV2pxSW9RZ2ZjdlZJeWJ2TUhRN3U3UllTZzNrVHZXdElyb3VFeXBZa2hvcGFLOENrYzBhLURtWFBVWjBta2FFdkhaOUpnZzZ1STQzU2xfVEJ1SGdISW9JTG1iOTZ0OWc?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-10",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-bee1717014df3624e4",
       "title": "DMM GAMES15周年！ 「16タイプ診断」やリリースタイトルを振り返る特設ページ公開ー現金100万円など当たるプレゼントキャンペーンも（インサイド） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hVGFsU3N5b1hlSTJ2Q0hHWXhQYW5ad2llVC1ldm5JSlNUcFZPTUpUcV8yRi1GSnFzRzlGczFtSUFQTFk2VS1TTVV1SEtpNVlSYkQyYVg5d09GOUs0bFlwRnRzamMwSXZ2Tzg3V1pzamlkaV9udU9RWUtmRWNTalE?oc=5",
@@ -136,19 +162,6 @@
       "id": "rss-8e4482758ed2d6c326",
       "title": "DMM GAMES15周年！ 「16タイプ診断」やリリースタイトルを振り返る特設ページ公開ー現金100万円など当たるプレゼントキャンペーンも 4枚目の写真・画像 - インサイド",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bDM4TzZaNVhDa1NqSTBUd05JRko2aV9va2FtUzdmeEhtUUJEUk1qR1FGS2hHOVFMTGJjRkNaZW9LN2NzX0pkLUttVEtfQ0hXY0NDS01uLUZrM3ZjZVBiT2IxaFZjSkR6WDFybEhGVzJndFhvaDNZ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-10",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-8c6c20100dfa1a0807",
-      "title": "DMM GAMES15周年！ 「16タイプ診断」やリリースタイトルを振り返る特設ページ公開ー現金100万円など当たるプレゼントキャンペーンも - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLelBUV2pxSW9RZ2ZjdlZJeWJ2TUhRN3U3UllTZzNrVHZXdElyb3VFeXBZa2hvcGFLOENrYzBhLURtWFBVWjBta2FFdkhaOUpnZzZ1STQzU2xfVEJ1SGdISW9JTG1iOTZ0OWc?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -263,19 +276,6 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-aa295e1c7e8ae81fc5",
-      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分を - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DZ3Jwb1ZxdEg5aHEzMkpKMHVhNFhtbTBKeV9TZkNiRElXOEc5WHlPNndTMGlIUGd5UFdfNGxObEtDdUNLemZ1V1hfT3lhbU5HSUw3Vg?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-07",
-      "source": "Google ニュース"
-    },
-    {
       "id": "rss-c7510d1b4ceeac279f",
       "title": "大阪・梅田の地下街「ホワイティうめだ」でクリスマス抽選会。ペア旅行や家電ギフトカード、神戸牛が当たる！ - マイナビニュース",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kWkJkRE80cEQzTkVDYjNYdXNmamRmN0tEV3YzV3F3WFZfYWdjbEhHTWxCSjFPNmV2a3RwOG9qZlctQ3hkMFVtMG1rT2drX2lEQTRyLVZxNUhVWWZC?oc=5",
@@ -305,6 +305,19 @@
       "id": "rss-bf74e728a883634d1d",
       "title": "大阪・梅田の地下街「ホワイティうめだ」でクリスマス抽選会。ペア旅行や家電ギフトカード、神戸牛が当たる！ - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SUlBhQUZ1cGdmTXZnRjE0d3Q3RDUzOVBHdEFZSUFDN0RaM3R5a3hCZDhhQ1dvUXpOX3JpSm9sb3NIVk81QjMzU1gwN0hheWlpekhEVHlFb3I1bGdfZWVF?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-07",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-aa295e1c7e8ae81fc5",
+      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分を - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DZ3Jwb1ZxdEg5aHEzMkpKMHVhNFhtbTBKeV9TZkNiRElXOEc5WHlPNndTMGlIUGd5UFdfNGxObEtDdUNLemZ1V1hfT3lhbU5HSUw3Vg?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -1901,42 +1914,42 @@
       "source": "PR TIMES"
     },
     {
-      "id": "rss-41518d9927d361b606",
-      "title": "「Microsoft 365／Microsoft Copilot導入」に関するアンケート：抽選でAmazonギフトカードが当たる - TechTargetジャパン",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qdkNSX19FZE9VM2I3T0JYN1cySmNwcVJ1Z1ViQ3VpMC0wcTlfaFVtU1h3UDZqRFFodEFPLU5KR2Q1eHFybEl6YjNRNndBaVRSeW5tV09WdEJIWnhISnk4M0lmdzJQRzljRUJwUDhXOFc?oc=5",
+      "id": "rss-22bc98a209a08008ab",
+      "title": "自分では買わない。でも、もらったら最高。KINUJOの高級ドライヤーは「おしゃれな彼女」へのクリスマスプレゼント向きでした｜Silk Premium Dryer - マイベスト",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBakN5dG5pSzZVb2tVMVFSM1lHV21TTWVTMWJ4aEFGNkhCUWNwU01WejQ5UTVjUEZFa3lQbTRwSDRjWmp3cElyZA?oc=5",
       "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
+      "category": "家電・デジタル",
+      "priority": 100,
       "registration": "未確認（応募先で確認）",
       "method": "unknown",
       "deadline": null,
-      "createdAt": "2026-11-13",
+      "createdAt": "2026-12-14",
       "source": "Google ニュース"
     },
     {
-      "id": "rss-54cac7ee760b017c8e",
-      "title": "森永製菓「金の香る甘酒＜柚子＞」を期間限定販売。先着でQUOカードPayが当たるキャンペーンも - グルメ Watch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRE1ZN1Byb0RwemxFaGc4aEdTY0pzT1ctZFYwaTlpcmxxT1haVUZqcFRxbklPVHJNeDJsWFlRT3lJVWdIN2xzSi1NYzhqdFJUYWFGNVdHd04wUko4bzVUekk0NFNtRXFEQmc?oc=5",
+      "id": "rss-aed57d3a0912d3c77f",
+      "title": "【クリスマスプレゼントにもおすすめ】“予算2万円台”の大人気美容家電3選（MAQUIA） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQi1ONW5Tazh3c042QjFoSGVYQTN3M0pPVXhsUjR0dXVkVDVRcXUzV1lvWTFPd3lzZkI4aEJrTWhUUzdoSGFaS3VPdnMxdlRCQjM4UkI5bkNhNnZySjVFVFdnY01kc1RNMHVwSTl4TlJCUVp3UzNmY01zRTgtY3c?oc=5",
       "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
+      "category": "家電・デジタル",
+      "priority": 100,
       "registration": "未確認（応募先で確認）",
       "method": "unknown",
       "deadline": null,
-      "createdAt": "2026-11-13",
+      "createdAt": "2026-12-13",
       "source": "Google ニュース"
     },
     {
-      "id": "rss-cfc7a9ac5d649acfbd",
-      "title": "黒はんぺんのフライ×ブラックフライデー 抽選で商品券や食事券当たる「ブラックはんぺんフライデー」始まる＝静岡市8商業施設 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16RUZoQzFQSFp4Z2NyN2xQT3BmM1Jwel9qdEtYeXNmNE5sb050SVVzSGozUllrTlpKQUVzWFNSUVR4bGM4bVZ3X3ZMN29uN19DTENmTjFOUUFBSVlWMTRmU2M0bkNkOTVSX3g0bjdEUdIBdEFVX3lxTE9rcnVwMjVtY0kyWWZ5TTZ0OFJXTl9reTZIemRjV3VlWklwbkVZUWFJUXFQNlVLZUM0Nzk1aXFkX0J0ZG9IV2w3NXFCNVlaUXdiTV9DSTJoWVFmWmphTGlvWEZJSkFfdWxUMTJyaXpmaGhMdjJ1?oc=5",
+      "id": "rss-7c79f5386b42edbd2e",
+      "title": "【クリスマスプレゼントにもおすすめ】“予算2万円台”の大人気美容家電3選 (MAQUIA) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXBsc2pCazNyQy1NTzZQTGJnUGR3UnZONklLXzRqSVk0dTZiUHZ1Q0Y1c3M3NEE4cmswQjg1WDdGYnRuc1RVcWZUNXY0dm5XRW9LWko3dmdlS0lVYUhxOXNwMjVvUG51Wl9JRFUtN242cHU2QXgxZWFKclVDbDBHS18teWdzZmlKelJPV0dB?oc=5",
       "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
+      "category": "家電・デジタル",
+      "priority": 100,
       "registration": "未確認（応募先で確認）",
       "method": "unknown",
       "deadline": null,
-      "createdAt": "2026-11-13",
+      "createdAt": "2026-12-13",
       "source": "Google ニュース"
     },
     {
@@ -1953,9 +1966,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-b4b4bc965ca3ad28af",
-      "title": "講談社 懸賞企画の賞品を5500人以上に未発送 ViViや週刊少年マガジンなど対象 (テレビ朝日系（ANN）) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl9oRjg5aTVqeloxS2g0bWlaSVF3WnM4VEdaWUktNVBLdHdnZXJEaHJRNG5fTHJ0dGs4dDNTN1RIR1laSHhpV09sWjJGREdvN2o3cVhOWjBlOGRfWVAtbDRVU3Z6Y1NDV0hjQ3BQLWRHTDgzelNnWXVKblhmclpNNnlXSWRpeFptRVRscEp3?oc=5",
+      "id": "rss-242b5bc9781d0060ce",
+      "title": "感謝を込めて♡豪華賞品が当たる「SPECIAL THANKS CAMPAIGN 第1弾」開催！〈3週連続〉 - UMKテレビ宮崎",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TRllXT3JCckU4eVF3RDJwVzQ5VUQ5U1UtQk5mTHpXb1kxaFJEWlkwRkI0dTZMMlJ6YVhDLTczVEJlWFFRV29UZGpqY2YzUGc?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -1966,9 +1979,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-242b5bc9781d0060ce",
-      "title": "感謝を込めて♡豪華賞品が当たる「SPECIAL THANKS CAMPAIGN 第1弾」開催！〈3週連続〉 - UMKテレビ宮崎",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TRllXT3JCckU4eVF3RDJwVzQ5VUQ5U1UtQk5mTHpXb1kxaFJEWlkwRkI0dTZMMlJ6YVhDLTczVEJlWFFRV29UZGpqY2YzUGc?oc=5",
+      "id": "rss-b4b4bc965ca3ad28af",
+      "title": "講談社 懸賞企画の賞品を5500人以上に未発送 ViViや週刊少年マガジンなど対象 (テレビ朝日系（ANN）) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl9oRjg5aTVqeloxS2g0bWlaSVF3WnM4VEdaWUktNVBLdHdnZXJEaHJRNG5fTHJ0dGs4dDNTN1RIR1laSHhpV09sWjJGREdvN2o3cVhOWjBlOGRfWVAtbDRVU3Z6Y1NDV0hjQ3BQLWRHTDgzelNnWXVKblhmclpNNnlXSWRpeFptRVRscEp3?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2005,6 +2018,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-5a5c605f7c856fa0a3",
+      "title": "12/12(土)～12/20(日)レイクウォーク岡谷『クリスマスイベント』開催！家電などのプレゼント企画、お買い物券が当たるバルーンくじ、サンタのライト作り体験も♪＠長野県岡谷市 - Web-Komachi",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBodVBiTDVsS2owcEhDelR2Y3RfYVZOY1BkUnhZM05TMVFjMEh0T1JybFZwYm1GWlA2SElNYVBGdkx0U1FmMDcyV0FWTEF1QQ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "家電・デジタル",
+      "priority": 100,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-10",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-4acdf8455caa715522",
       "title": "資生堂「エリクシール」がベストコスメ累計730賞を受賞！受賞を記念した特別セットのプレゼントキャンペーンも開催 - 千葉テレビ放送株式会社",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OV1c2U1Z3a3VGSC1xZ1VLQ0FWV2p2UnVqdVI1T0FtcXpWRF9pOWlBYk8tcU0tWHVkbkxZcTZTc2ctT1d4OW1LdE5teFVMb1ZvemJENWtFQndnUU5HM0dR?oc=5",
@@ -2031,19 +2057,6 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-5a5c605f7c856fa0a3",
-      "title": "12/12(土)～12/20(日)レイクウォーク岡谷『クリスマスイベント』開催！家電などのプレゼント企画、お買い物券が当たるバルーンくじ、サンタのライト作り体験も♪＠長野県岡谷市 - Web-Komachi",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBodVBiTDVsS2owcEhDelR2Y3RfYVZOY1BkUnhZM05TMVFjMEh0T1JybFZwYm1GWlA2SElNYVBGdkx0U1FmMDcyV0FWTEF1QQ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-10",
-      "source": "Google ニュース"
-    },
-    {
       "id": "rss-69af6e2669e57542fd",
       "title": "資生堂「エリクシール」がベストコスメ累計730賞を受賞！受賞を記念した特別セットのプレゼントキャンペーンも開催 - 千葉テレビ放送株式会社",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ha2NpcGNfNnhSVHczWGszQmF3bW92ODBNU2Jwd0hzSkhvV0I4UVMyN3pzY1EwM1pucGdCN2lYZHN6UG5sWk5hSmloNDBOTnRKNWVJRHp3VV94Y0NCemV1MGRiUHE?oc=5",
@@ -2057,9 +2070,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-5b2c25291daaa90979",
-      "title": "16年前の石川・加賀市コンビニ強盗殺人事件 “懸賞金”受付が1年間延長 情報提供を呼び掛け (テレビ金沢) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE1EUHlDUmZTdjB1WlVKX09qZ0J2WHF3VXlSWHZGeXRyWkdqbWlYVlRrMEZlNFhRSmw5cU9ES2hHbEs5RmdkcnFycVcySS0ydktzanFoaEZxUXBCQmsyaTdvc2lTcy1oY0t5UDQ2S3hnODN4X2ZZZ1hvUlYycFA5NE5CME0ydmxNVzc2aDZn?oc=5",
+      "id": "rss-2e7462995cc80b789f",
+      "title": "絵本や玩具、家電などが当たる【絵本ナビ 大感謝祭2026-2027】12月7日（月）より第2弾スタート - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5abVY4Z1RUdVJJLUVfeTdQQ3JfSG5IQzUyQlRWMW9iV19PVHdibFROMlR6eDRNTExjNmF4RWUzUWNKR2lXZ3Exek1ZREhNWXV5VkFhTjRRUnJXdUtBblRHRlo1aHppNkVxSEE?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2070,9 +2083,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-2e7462995cc80b789f",
-      "title": "絵本や玩具、家電などが当たる【絵本ナビ 大感謝祭2026-2027】12月7日（月）より第2弾スタート - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5abVY4Z1RUdVJJLUVfeTdQQ3JfSG5IQzUyQlRWMW9iV19PVHdibFROMlR6eDRNTExjNmF4RWUzUWNKR2lXZ3Exek1ZREhNWXV5VkFhTjRRUnJXdUtBblRHRlo1aHppNkVxSEE?oc=5",
+      "id": "rss-5b2c25291daaa90979",
+      "title": "16年前の石川・加賀市コンビニ強盗殺人事件 “懸賞金”受付が1年間延長 情報提供を呼び掛け (テレビ金沢) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE1EUHlDUmZTdjB1WlVKX09qZ0J2WHF3VXlSWHZGeXRyWkdqbWlYVlRrMEZlNFhRSmw5cU9ES2hHbEs5RmdkcnFycVcySS0ydktzanFoaEZxUXBCQmsyaTdvc2lTcy1oY0t5UDQ2S3hnODN4X2ZZZ1hvUlYycFA5NE5CME0ydmxNVzc2aDZn?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2580,19 +2593,6 @@
       "id": "rss-bf2bb477f9560db8bf",
       "title": "４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWODJ4OWVjaWJGSnplSkpTaXFkWUxLYXZEN1Y1SGpmYnJwM2hqYldiZ2JFUmF2WXhRV1E3VXBQU2ZJOTFXbUVHakZZUC1yZ1VVYWQ5Zg?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-26",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-6b97c4e9eda33eda3d",
-      "title": "４０，０００円相当の人気家電やカタログギフトなどが当たる！＞京王モール開業５０周年×小田急エース開業６０周年を記念し、両施設初の合同抽選会を開催します！ - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIdjNMNFJqR0tVeXVLNDZsZ201aW9fMnZOcDZZUVpGcDFsZlNEbTNwWlVBY08wSEs0T0NkMUU2ejdibnhCcUYyWVg3QkhOWkpGaWROb3BxQmRJZHBMa01LOE1tTFQ1dWdzUjB3U1RNSTVudDJn?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
