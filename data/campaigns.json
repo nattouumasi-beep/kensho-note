@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:43:37+09:00",
+  "generated_at": "2026-12-16T19:11:11+09:00",
   "source": "Public PR TIMES, Google News, and giveaway blog RSS; candidates unverified",
   "items": [
     {
@@ -13,6 +13,19 @@
       "method": "form",
       "deadline": null,
       "createdAt": "2026-12-04",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-e87ddbacd7bc570ad2",
+      "title": "「エンタープライズAI活用・基盤整備」に関するアンケート：抽選でAmazonギフトカードが当たる - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UMXEzRHFOcmw1cFJGbHd0TGw4VEtmZ3JIMkNscWdzSU0wVHJKN1h0ZnVIX09UTGt4ZEIzMDFOaFhwWmp4QW5rT2pQdnU3c2NKemFuT3YyYVFYMjdvUTR0aERaTVdicUo5RjRYZzk5Qk1uZw?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-16",
       "source": "Google ニュース"
     },
     {
@@ -172,19 +185,6 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-6cbb33052d909f13e9",
-      "title": "講談社の懸賞未発送。QUOカード2000円と5000円の分かれ目と、167件の一覧が示す管理の空白 - coki",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MNlpjWVJfUzF0eFhiZGZ3R1NBM29Xa0drTGJaZTRGaFZ2TjhuRnp4MTMydjk3WWVPWE96WmR4a2dZcmN5dWdZM3lwTHF0Qms?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-11",
-      "source": "Google ニュース"
-    },
-    {
       "id": "rss-b2dc65c7b5d56bca65",
       "title": "講談社、167件の懸賞で賞品を送らず 週刊少年マガジン49件・別冊少年マガジン16件など延べ5500人以上 対象の調べ方とお詫びのQUOカード - https://mediadogs.jp/",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xaFd4RkxQRzhSVXlfdkpjbVh1XzBSQ2cxdkNBZ2lPTUplaURxUzkzYTJQaTNPVEY1NjMzOE5SV2Vva25lWEY0ZGtsXzZnMFVFZmxCT2dVNUlORXdLRVR5QmJCb2FNOGNHZFJkWS1SUmVfOXlCVkJWTHUxR0JxWHc?oc=5",
@@ -201,6 +201,32 @@
       "id": "rss-9165450859684a0b84",
       "title": "「クラウドセキュリティの実態」に関するアンケート：抽選でAmazonギフトカードが当たる - TechTargetジャパン",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zYXA5ZzFhOUJPeE5tSWdUM1VpeVhvZGVPVktkaTQwUjZKNkhhSGhScGRySkotUXJpRlNzSHhFT2ZOaUFLTV9jNjNEZmFLSVJzQjRQVUJFckVMZ1FZakpneHROdzlJTmtLdm5pRDVDdVQ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-11",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-57fbe9fbc6d9380af5",
+      "title": "《Amazonギフトカード5000円×15名様プレゼント！》リアル＆オンライン同時開催「売れない空き家セミナー」（12月19日）訳あり・解体できない実家や空き家を手放す方法とは？《参加無料》 (1/1) - 女性セブンプラス",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5EMlF6RVA4UzVKNnBTSjMtYU10d1ctVHhmcXRtOU9WcVZBaGt2cEpneURwTUVpNFN2?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-11",
+      "source": "Google ニュース"
+    },
+    {
+      "id": "rss-6cbb33052d909f13e9",
+      "title": "講談社の懸賞未発送。QUOカード2000円と5000円の分かれ目と、167件の一覧が示す管理の空白 - coki",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MNlpjWVJfUzF0eFhiZGZ3R1NBM29Xa0drTGJaZTRGaFZ2TjhuRnp4MTMydjk3WWVPWE96WmR4a2dZcmN5dWdZM3lwTHF0Qms?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -315,6 +341,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-24c6060488f03c14e8",
+      "title": "回答者から抽選で10名にAmazonギフト券5,000円分進呈！「自転車イベントに関するアンケート」を実施中 (FUNQ) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXAzT1U1V3VsLUFrQTFXb0R2UF9rWEprYWFDUVJjaEV3XzFfbjc5RXFGWS1yRzRWYWZ0NmJOVm9uR0JsOEtaU2k2aXFneHZkVjJQT09hTjJaVGtYeFB4dEJvYTN2dlRaWXJDSDJ5QlY2UEZiWmg1VFpKQ29SdXNnRF80X3cxMDItSmY5MHR3?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-08",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-09bee2784e81174af3",
       "title": "回答者から抽選で10名にAmazonギフト券5,000円分進呈！「自転車イベントに関するアンケート」を実施中 (FUNQ) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm5JdHNzRjFIV0hWOGlYMTg1RjhfaG1qYTU3SmdQNFN3dWZyamVPLUJHZDVfa2FHcW4tOUFPXzMtajF1SzF2dndoTTZlSEhrZDNDVzF2MUJGU0drNDU3bWVUc3E0c2FTMTFZajVJd1hTbEhMb1FjYTVBMHQyb25sXy1qOFd0UnFBcUpPS2t3?oc=5",
@@ -380,6 +419,19 @@
       "source": "Google ニュース"
     },
     {
+      "id": "rss-60bb5973901ebe7b72",
+      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分をプレゼント - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tN2d3RkFDc3lMOEFNeVIzZmFVbUtrYlJtRGJIWTlhTGtqSWVESnlYYzl4N3lWWVJib0Vobk44ZHYwWEEtYVlz?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-07",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-c7510d1b4ceeac279f",
       "title": "大阪・梅田の地下街「ホワイティうめだ」でクリスマス抽選会。ペア旅行や家電ギフトカード、神戸牛が当たる！ - マイナビニュース",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kWkJkRE80cEQzTkVDYjNYdXNmamRmN0tEV3YzV3F3WFZfYWdjbEhHTWxCSjFPNmV2a3RwOG9qZlctQ3hkMFVtMG1rT2drX2lEQTRyLVZxNUhVWWZC?oc=5",
@@ -393,9 +445,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-aa295e1c7e8ae81fc5",
-      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分を - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DZ3Jwb1ZxdEg5aHEzMkpKMHVhNFhtbTBKeV9TZkNiRElXOEc5WHlPNndTMGlIUGd5UFdfNGxObEtDdUNLemZ1V1hfT3lhbU5HSUw3Vg?oc=5",
+      "id": "rss-bf74e728a883634d1d",
+      "title": "大阪・梅田の地下街「ホワイティうめだ」でクリスマス抽選会。ペア旅行や家電ギフトカード、神戸牛が当たる！ - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SUlBhQUZ1cGdmTXZnRjE0d3Q3RDUzOVBHdEFZSUFDN0RaM3R5a3hCZDhhQ1dvUXpOX3JpSm9sb3NIVk81QjMzU1gwN0hheWlpekhEVHlFb3I1bGdfZWVF?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -406,9 +458,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-bf74e728a883634d1d",
-      "title": "大阪・梅田の地下街「ホワイティうめだ」でクリスマス抽選会。ペア旅行や家電ギフトカード、神戸牛が当たる！ - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SUlBhQUZ1cGdmTXZnRjE0d3Q3RDUzOVBHdEFZSUFDN0RaM3R5a3hCZDhhQ1dvUXpOX3JpSm9sb3NIVk81QjMzU1gwN0hheWlpekhEVHlFb3I1bGdfZWVF?oc=5",
+      "id": "rss-aa295e1c7e8ae81fc5",
+      "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分を - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DZ3Jwb1ZxdEg5aHEzMkpKMHVhNFhtbTBKeV9TZkNiRElXOEc5WHlPNndTMGlIUGd5UFdfNGxObEtDdUNLemZ1V1hfT3lhbU5HSUw3Vg?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -510,6 +562,19 @@
       "source": "PR TIMES"
     },
     {
+      "id": "rss-54e3c0acefbc92e447",
+      "title": "抽選でAmazonギフトカード／ Uber Eatsギフトカード 3,000円分が当たる！クリエイターのための情報サイト「CREATIVE VILLAGE」クリスマスプレゼントキャンペーン’26 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56bzBfUTRtZC1wWXhJOWZ1bW1LNnhoM2ZqU0FBOE1tQW5iQndDaHNCbnJ2T25Bd01rYnZjOGNpektYaDlNNFJMLVpIaDc5Vkt4blljUjdxZF9mNjBIeEFDN21WLVh3R243bEE?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-04",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-695e2276bdb8077d25",
       "title": "【緊急調査】「お年玉」のリアル相場を教えてください！／Amazonギフトカードが当たる、ママイロアンケート（締切：12月17日） - アットエス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11LVpLQVQwNGxpU3hCZEc4RGVkbnlMRG5lY18wdXdyTUJiMGxXZkx0bWpmZm5QRlkyNFNHUFFmcExRdGZOdzZ5ODl5b3Q0UWVBRmZ5VFRDMFI4ZlZsZlE?oc=5",
@@ -523,9 +588,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-54e3c0acefbc92e447",
-      "title": "抽選でAmazonギフトカード／ Uber Eatsギフトカード 3,000円分が当たる！クリエイターのための情報サイト「CREATIVE VILLAGE」クリスマスプレゼントキャンペーン’26 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56bzBfUTRtZC1wWXhJOWZ1bW1LNnhoM2ZqU0FBOE1tQW5iQndDaHNCbnJ2T25Bd01rYnZjOGNpektYaDlNNFJMLVpIaDc5Vkt4blljUjdxZF9mNjBIeEFDN21WLVh3R243bEE?oc=5",
+      "id": "rss-8617349e516790f7f1",
+      "title": "【TOKAI RADIO】「SUNDAY FUNDAY!」2週連続オールリクエスト リクエストで番組に参加 Amazonギフトカード5,000円分が当たるチャンス - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14S0Q1X3Iwc1pobDdORVdUaWdCbTFzMzBkeTgxY3ZkTUl6NmFZZ19oTTF4N3l4cnpGcHZKSTRJZUtkWjA3S0JHNWVhTDhsamM?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -601,6 +666,19 @@
       "source": "PR TIMES"
     },
     {
+      "id": "rss-36b43e3065bd8b4e6e",
+      "title": "商品券や六花亭の銘菓を抽選でプレゼント 冬のキャンペーン実施中！｜Infoseekニュース - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12LXBnSnowS1ZTQjlhV1JGSWZPRjg2V1duR0czaUZBdkdOZEZfZWxSdWNWRHhpSzh1Y3RPTnRVSWU3MEFvYVJuRDVDSUN1R1Y5WW1aX0ViQkxlLXNNS2RLSU13OHBaR1p5UDI5aTdrTnlRQQ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "ギフト券",
+      "priority": 105,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-03",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-66cfca48430f33a957",
       "title": "Amazonギフトカードに東京国際フォーラムの館内共通利用券、抽選でiPadも。「イプロスAI-産業World 2026」来場特典・キャンペーン7種まとめ＜12/9・10＞ - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdmFhRjFQUmZJYnByRkVyOVVUOUJycmdOTjZCNXoxd01IcnN2WXdCTVA1dG5PSThhSG9lMjlYTWtkRVRkOTA3aVRWRjZMZjhKUmhZQmZaOW9nbWRxWWR6d3VUYnhxM2dLc3c?oc=5",
@@ -643,19 +721,6 @@
       "id": "rss-3e62eeff6b4118735e",
       "title": "自転車イベントに関するアンケート、12/21まで実施中！ 抽選でAmazonギフト券5000円分が当たる - サイクルスポーツ.jp",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZM29kS01NLUVoRDRDMVlwWm9sbFh5eXdLNVRhMlI0b3Vjem1mRTRzOE9hNnhSS2NpLVZCUDhiYUtyR2k2ZGlnX3FTaHpiT3R1TDJuNVZuendzUQ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "ギフト券",
-      "priority": 105,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-03",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-36b43e3065bd8b4e6e",
-      "title": "商品券や六花亭の銘菓を抽選でプレゼント 冬のキャンペーン実施中！ - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12LXBnSnowS1ZTQjlhV1JGSWZPRjg2V1duR0czaUZBdkdOZEZfZWxSdWNWRHhpSzh1Y3RPTnRVSWU3MEFvYVJuRDVDSUN1R1Y5WW1aX0ViQkxlLXNNS2RLSU13OHBaR1p5UDI5aTdrTnlRQQ?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "ギフト券",
       "priority": 105,
@@ -1992,6 +2057,19 @@
       "source": "PR TIMES"
     },
     {
+      "id": "rss-5ac9fd4576576ef82a",
+      "title": "寿建設／２７年重機の旅カレンダー作成／プレゼントキャンペーン実施中 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zcmJnME5JLWhTRy1zMFJRaEp3bVlTVmlfazVmemZGNTROQm9iZk0zOVBxNDhpVHBPRjlMYU9Ha1k0bW9qY2tPWWJhN01lSnpxQmVWN1lCcng1SU03N1VJ?oc=5",
+      "organizer": "案内記事（主催者は要確認）",
+      "category": "家電・デジタル",
+      "priority": 100,
+      "registration": "未確認（応募先で確認）",
+      "method": "unknown",
+      "deadline": null,
+      "createdAt": "2026-12-16",
+      "source": "Google ニュース"
+    },
+    {
       "id": "rss-d82e9efc1d111cd627",
       "title": "SHOW-WA＆MATSURIによる年末恒例の大イベント！FODのPPVにてLIVE配信決定！特典映像を公開＆プレゼントキャンペーンも実施 - フジテレビ",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mLWs3SUVwZm5JeGxmdjFnMDNTT2RHX2hlQVFGMWxGNWtZV3hQQTByazFjdzdUVDgwdjEwTzVjcTBvdldLaEZ5aGtDZk5pX2lLdjN6ZjMzeGJsTlRwTERj?oc=5",
@@ -2083,9 +2161,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-36a38fa9e7aad41893",
+      "id": "rss-7c79f5386b42edbd2e",
       "title": "【クリスマスプレゼントにもおすすめ】“予算2万円台”の大人気美容家電3選 (MAQUIA) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRm1CNDRnemtPUnBhY08zOUxwRTdocS13WDRtRWJjTkFyTVFrMTNQNnlwNjEtdENZV0Q2eG1QZ0dSSUhaVnQyUGVfcW5OYk1xc1pLTEM1TWRXR3VOYmV6TFlhaTg3YXBRUzBZWlpzM1JqcWpRREQwOWtlYmRwUHdrTUZXbmNZQUJGRkRrZjdR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXBsc2pCazNyQy1NTzZQTGJnUGR3UnZONklLXzRqSVk0dTZiUHZ1Q0Y1c3M3NEE4cmswQjg1WDdGYnRuc1RVcWZUNXY0dm5XRW9LWko3dmdlS0lVYUhxOXNwMjVvUG51Wl9JRFUtN242cHU2QXgxZWFKclVDbDBHS18teWdzZmlKelJPV0dB?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2096,9 +2174,9 @@
       "source": "Google ニュース"
     },
     {
-      "id": "rss-7c79f5386b42edbd2e",
+      "id": "rss-36a38fa9e7aad41893",
       "title": "【クリスマスプレゼントにもおすすめ】“予算2万円台”の大人気美容家電3選 (MAQUIA) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXBsc2pCazNyQy1NTzZQTGJnUGR3UnZONklLXzRqSVk0dTZiUHZ1Q0Y1c3M3NEE4cmswQjg1WDdGYnRuc1RVcWZUNXY0dm5XRW9LWko3dmdlS0lVYUhxOXNwMjVvUG51Wl9JRFUtN242cHU2QXgxZWFKclVDbDBHS18teWdzZmlKelJPV0dB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRm1CNDRnemtPUnBhY08zOUxwRTdocS13WDRtRWJjTkFyTVFrMTNQNnlwNjEtdENZV0Q2eG1QZ0dSSUhaVnQyUGVfcW5OYk1xc1pLTEM1TWRXR3VOYmV6TFlhaTg3YXBRUzBZWlpzM1JqcWpRREQwOWtlYmRwUHdrTUZXbmNZQUJGRkRrZjdR?oc=5",
       "organizer": "案内記事（主催者は要確認）",
       "category": "家電・デジタル",
       "priority": 100,
@@ -2522,84 +2600,6 @@
       "method": "unknown",
       "deadline": null,
       "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-2cfbfa7dad33d67b45",
-      "title": "スマホRPG「ミリオンモンスター」で声優「澤田姫」さんの 直筆サイン色紙が当たるキャンペーンを12月1日より開催！ | 株式会社EX - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VX0l3QllFcE96TXhHc2dsaFZybXlYT3JuMTJkWW5tNlo4cFc1X3IzYXh5OUZRanBHV1lzNV9ZN2tZY2hoYWttaldwQkdaUQ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-4284b4fb6699b9c343",
-      "title": "【出演者第2弾】「テレビ大阪感謝祭2026」スタジオメンバーに黒田有、橋下徹、海原やすよ ともこ、石井亮次、島田秀平が決定！総額100万円相当のプレゼント内容は生放送で発表 - AGARA 紀伊民報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Qc2xhOXgzM3NLZjREZ3ZidGpLSkxRblRrTldtZFo4U3FaS1B4MnJhckE2d3lGOUxWYnJ4ZjJwZzl4RG1YdUc0VTQ2UEFWVnNFRmZpMnhCbDJkSWw2ZlRURw?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-12-01",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-b55f0ed05133776c0a",
-      "title": "「毎年、プレゼント選びに迷う」人へ。クリスマス・年末年始に贈って喜ばれる美容家電4商品を、Amazonブラックフライデー（11月27日から）でセール販売【Ur.Salon】 - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ha2NpUjFfZldfV2pzUXVkTVJ2bUtTRWk1M093Z04yb0tvNmpveU1DM3VXNlhRVnpXNENDSDU5VjJMSm9RWkswYlRSM2Vacm9vWkliYWViV2FpYVpGZmtv?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-30",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-32d93c1c394d4e38f2",
-      "title": "チバテレ＋プラスを友だち追加してLINE スタンププレゼント🎁キャンペーン中 | チバテレ＋プラス - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82OFpaMnQ1M293bTIzcFpDVFBPLXNaTm93UDFpVmtITzZqaXF2Mjd3cVhHUl9XMm1MYmZ5bEdmdEZJWW1WbTFzMGxFYTZKNnU0RWtIdVMzZWx6T2hRZWhr0gFkQVVfeXFMUFpKZExEMFk4N1hvTUFEVDRNX0F2dVpZRGVqMENocGN1Q3B2em9weTJNWWgzOWRPaGJXU3Q4LUwyUjBPOUJDM19QcE50WTNGSEp4ZjhnNGZpZmlWOHU0REo3bFFtag?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-30",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-657440aea0005402e5",
-      "title": "「夫婦で年1万円分。長い間、子どもへのプレゼント代が浮いた」52歳女性が15年以上持つ家電系優待銘柄 - au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xOVFOdWVzOE8xVFBLdHJUVVAwbVRTNTN6dEwzMENqRFFGZHg1LUpCU040X0pTYmxKTUpuZHhjOEhwdGhHOE5TN2NVdEc0Z3VCbFdZeTNVcEZfWklHOXpBQXBXczd6bFN6ZjFCVlF3?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-29",
-      "source": "Google ニュース"
-    },
-    {
-      "id": "rss-d2201c00de6e8bb3ee",
-      "title": "「夫婦で年1万円分。長い間、子どもへのプレゼント代が浮いた」52歳女性が15年以上持つ家電系優待銘柄 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SMzFQU3RQcmRPb0l4MHA0MHhNcmFsdzduV0szRllzRG42YW1HMVoweXdkVUZUN1l2RFg0OWJHcUt0c0xoSzB0TVBTallDa3pwTlR6M1ZvLXNoOHQ0WUpjX2oydzljbC00T25mRHBlaXdqaGJJZXpNN9IBfkFVX3lxTE04NF9BcFlZamJhanF1QURQUzdZMnpSYnlmVUVmdkM2dG9ydU9tNUhpNVNfSTNncU0xWVJ5Sk9jWXN3cmo5SWhGak5lT0tHSkgwVU4teXBYT01RV09VaGp6YXpNTVphcEM3dnlMRUt1eEZrdkNDMFd6c3pzQ2ZBUQ?oc=5",
-      "organizer": "案内記事（主催者は要確認）",
-      "category": "家電・デジタル",
-      "priority": 100,
-      "registration": "未確認（応募先で確認）",
-      "method": "unknown",
-      "deadline": null,
-      "createdAt": "2026-11-29",
       "source": "Google ニュース"
     }
   ]
